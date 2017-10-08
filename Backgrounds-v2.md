@@ -1,1 +1,1 @@
-![osrs](https://img00.deviantart.net/1de2/i/2016/339/d/9/wilderness_by_rs_legendarts-daow3oi.png)
+![osrs](https://i.ytimg.com/vi/2oLNG6Kjslg/maxresdefault.jpg)
